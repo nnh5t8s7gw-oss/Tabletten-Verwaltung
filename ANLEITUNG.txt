@@ -1,0 +1,7 @@
+TABLETTEN VERWALTUNG
+
+1. ZIP entpacken. index.html am PC zum Ausprobieren öffnen.
+2. Für iPhone: kostenloses GitHub-Konto erstellen, neues öffentliches Repository anlegen, index.html, manifest.json, sw.js und beide PNG-Dateien direkt ins Hauptverzeichnis hochladen.
+3. Settings > Pages > Deploy from a branch > main / (root) > Save. Die angezeigte HTTPS-Adresse nach der Bereitstellung in Safari öffnen.
+4. Teilen > Zum Home-Bildschirm > Hinzufügen. Einmal online vollständig laden.
+5. Daten bleiben lokal; PC und iPhone synchronisieren sich nicht. Regelmäßig JSON-Sicherungen exportieren. Keine persönlichen Sicherungsdateien ins öffentliche Repository hochladen.
